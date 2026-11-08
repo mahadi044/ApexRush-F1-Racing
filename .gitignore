@@ -1,0 +1,40 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local backups and development snapshots
+*.backup
+*.before_*
+*.broken_before_restore
+
+# Local debugging files
+debug_code/
+
+# Local environment and generated data
+.env
+.env.*
